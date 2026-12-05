@@ -7,10 +7,10 @@
   <a href="https://x.com/Ryvex786"><b>X</b></a> &nbsp; / &nbsp;
   <a href="https://www.reddit.com/user/Stalwart786/"><b>Reddit</b></a> &nbsp; / &nbsp;
   <a href="https://t.me/Ryvex786"><b>Telegram</b></a> &nbsp; / &nbsp;
-  <a href="https://discord.com/channels/1572892708664643584/1572892710283649055"><b>Discord channel</b></a>
+  <a href="https://discord.com/channels/1572892708664643584/1572892710283649055"><b>Discord</b></a>
 </p>
 
-<p align="center"><sub>Faiz Alam · Online as <b>ryvex786</b> · Discord: <b>Ryvex78</b></sub></p>
+<p align="center"><sub>Faiz Alam · Online as <b>ryvex786</b> · Discord: <b>Ryvex786</b></sub></p>
 
 ## Business processes. Clear logic. Useful software.
 

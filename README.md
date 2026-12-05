@@ -39,8 +39,8 @@ A rural Japanese railway station in spring, built as an interactive low-poly 3D 
       <br><sub>Power BI · Excel · Python · SQLite</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/faizalam70806/snake-3d"><img src="assets/cards/snake-3d.jpg" alt="3D snake game board with a green snake and an orange fruit in a lit teal arena"></a>
-      <br><b><a href="https://github.com/faizalam70806/snake-3d">snake-3d</a></b>
+      <a href="https://faizalam70806.github.io/snake-3d/"><img src="assets/cards/snake-3d.jpg" alt="3D snake game board with a green snake and an orange fruit in a lit teal arena"></a>
+      <br><b><a href="https://github.com/faizalam70806/snake-3d">snake-3d</a></b> · <a href="https://faizalam70806.github.io/snake-3d/">▶ Play in your browser</a>
       <br>Classic Snake in a lit 3D arena, with golden fruit, procedural sound, a saved high score and 23 deterministic gameplay tests.
       <br><sub>Godot 4.4 · GDScript</sub>
     </td>

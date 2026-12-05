@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Faiz Alam</title>
+  <desc id="d">ERP developer: Dynamics 365 Finance and Operations, X++ and SQL. Data tooling, process automation and 3D for the web.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.6" stop-color="#121b33"/>
+      <stop offset="1" stop-color="#1d1834"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+    <linearGradient id="rule" x1="0" x2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#f9a8d4"/>
+    </linearGradient>
+    <path id="petal" d="M0 -7 C5 -6 7 -1 0 7 C-7 -1 -5 -6 0 -7 Z"/>
+    <clipPath id="card"><rect width="1280" height="320" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .name { font: 700 64px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f8fafc; letter-spacing: -0.5px; }
+    .role { font: 500 24px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+    .tags { font: 500 17px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #94a3b8; letter-spacing: 0.4px; }
+    .handle { font: 600 15px ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fill: #5eead4; letter-spacing: 1px; }
+    .edge { stroke: #8b9cc7; stroke-opacity: 0.35; stroke-width: 1.5; }
+    .node { fill: #a78bfa; }
+    .node.alt { fill: #5eead4; }
+    .halo { fill: #a78bfa; fill-opacity: 0.18; }
+    .p { fill: #f9a8d4; opacity: 0; animation: fall 14s linear infinite; }
+    .p2 { animation-delay: -3s; animation-duration: 17s; }
+    .p3 { animation-delay: -7s; animation-duration: 13s; }
+    .p4 { animation-delay: -10s; animation-duration: 19s; }
+    .p5 { animation-delay: -12s; animation-duration: 15s; }
+    .pulse { animation: pulse 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes fall {
+      0% { transform: translate(0, -40px) rotate(0deg); opacity: 0; }
+      10% { opacity: 0.85; }
+      85% { opacity: 0.7; }
+      100% { transform: translate(-120px, 380px) rotate(320deg); opacity: 0; }
+    }
+    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.35); } }
+    @media (prefers-reduced-motion: reduce) {
+      .p, .pulse { animation: none; }
+      .p { opacity: 0.6; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect width="1280" height="320" fill="url(#dots)"/>
+    <rect width="1280" height="320" fill="url(#glow)"/>
+
+    <!-- data graph motif -->
+    <g transform="translate(0 0)">
+      <line class="edge" x1="820" y1="110" x2="930" y2="70"/>
+      <line class="edge" x1="820" y1="110" x2="900" y2="190"/>
+      <line class="edge" x1="930" y1="70"  x2="1040" y2="120"/>
+      <line class="edge" x1="900" y1="190" x2="1040" y2="120"/>
+      <line class="edge" x1="900" y1="190" x2="1000" y2="250"/>
+      <line class="edge" x1="1040" y1="120" x2="1150" y2="80"/>
+      <line class="edge" x1="1040" y1="120" x2="1130" y2="210"/>
+      <line class="edge" x1="1000" y1="250" x2="1130" y2="210"/>
+      <line class="edge" x1="1150" y1="80"  x2="1230" y2="150"/>
+      <line class="edge" x1="1130" y1="210" x2="1230" y2="150"/>
+      <line class="edge" x1="760" y1="220" x2="900" y2="190"/>
+      <circle class="halo" cx="1040" cy="120" r="22"/>
+      <circle class="node pulse" cx="1040" cy="120" r="10"/>
+      <circle class="node" cx="820" cy="110" r="6"/>
+      <circle class="node alt" cx="930" cy="70" r="5"/>
+      <circle class="halo" cx="900" cy="190" r="16"/>
+      <circle class="node" cx="900" cy="190" r="8"/>
+      <circle class="node alt" cx="1000" cy="250" r="6"/>
+      <circle class="node" cx="1150" cy="80" r="6"/>
+      <circle class="node alt" cx="1130" cy="210" r="7"/>
+      <circle class="node" cx="1230" cy="150" r="5"/>
+      <circle class="node alt" cx="760" cy="220" r="4"/>
+    </g>
+
+    <!-- drifting petals -->
+    <g transform="translate(900 0)"><use href="#petal" class="p"/></g>
+    <g transform="translate(1010 0)"><use href="#petal" class="p p2"/></g>
+    <g transform="translate(1120 0)"><use href="#petal" class="p p3"/></g>
+    <g transform="translate(1220 0)"><use href="#petal" class="p p4"/></g>
+    <g transform="translate(1290 0)"><use href="#petal" class="p p5"/></g>
+
+    <!-- text -->
+    <text class="handle" x="72" y="92">@RYVEX786</text>
+    <text class="name" x="68" y="160">Faiz Alam</text>
+    <rect x="72" y="182" width="120" height="4" rx="2" fill="url(#rule)"/>
+    <text class="role" x="72" y="228">ERP Developer · Dynamics 365 F&amp;O · X++ · SQL</text>
+    <text class="tags" x="72" y="264">Data tooling  ·  Process automation  ·  3D for the web</text>
+  </g>
+</svg>

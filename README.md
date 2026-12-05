@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/1alamfaiz/"><b>LinkedIn</b></a> &nbsp; / &nbsp;
   <a href="https://x.com/Ryvex786"><b>X</b></a> &nbsp; / &nbsp;
   <a href="https://t.me/Ryvex786"><b>Telegram</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/faizalam70806?tab=repositories"><b>Repositories</b></a>
+  <a href="https://github.com/faizalam70806?tab=repositories"><b>Repos</b></a>
 </p>
 
 <img src="assets/section-work.svg" width="100%" alt="The work" />

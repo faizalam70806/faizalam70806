@@ -1,28 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
-<title id="title">Faiz Alam — Ryvax</title><desc id="desc">ERP development, business automation, and interactive worlds.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="460" viewBox="0 0 1400 460" role="img" aria-labelledby="t d">
+<title id="t">ryvex786 — Faiz Alam</title><desc id="d">Technical profile banner with a circuit-inspired R monogram. Enterprise systems, data and automation.</desc>
 <defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#132a3a"/></linearGradient>
-<linearGradient id="accent"><stop stop-color="#65e5be"/><stop offset="1" stop-color="#69b7ff"/></linearGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8db7ce" stroke-opacity=".07"/></pattern>
+<linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#070c17"/><stop offset=".6" stop-color="#11172b"/><stop offset="1" stop-color="#17112d"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#31e8dc"/><stop offset=".52" stop-color="#5eaeff"/><stop offset="1" stop-color="#b98cff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#7964d5" stop-opacity=".25"/><stop offset="1" stop-color="#7964d5" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#98acdf" stroke-opacity=".055"/></pattern>
 </defs>
-<rect width="1200" height="350" rx="20" fill="url(#bg)"/><rect width="1200" height="350" rx="20" fill="url(#grid)"/>
-<rect x="0" y="0" width="7" height="350" fill="url(#accent)"/>
-<g font-family="Segoe UI,Arial,sans-serif">
-<rect x="56" y="40" width="148" height="30" rx="15" fill="#173d43"/><circle cx="74" cy="55" r="4" fill="#65e5be"/>
-<text x="88" y="60" font-size="12" font-weight="700" fill="#a3f4dd" letter-spacing="2">RYVAX / DEV</text>
-<text x="55" y="144" font-size="64" font-weight="700" fill="#f1f7fc" letter-spacing="-2">Faiz Alam<tspan fill="#65e5be">.</tspan></text>
-<text x="58" y="190" font-size="24" fill="#bed0de">Business logic. Interactive worlds.</text>
-<text x="58" y="226" font-size="17" fill="#8fa8bc">ERP development · Automation · Game experiments</text>
-<path d="M58 258H664" stroke="#34505e"/>
-<text x="58" y="297" font-size="13" fill="#8fa8bc" letter-spacing="2">DYNAMICS 365 F&amp;O</text>
-<text x="283" y="297" font-size="13" fill="#8fa8bc" letter-spacing="2">X++ / SQL</text>
-<text x="448" y="297" font-size="13" fill="#8fa8bc" letter-spacing="2">GODOT / GDSCRIPT</text>
+<rect width="1400" height="460" rx="22" fill="url(#bg)"/><rect width="1400" height="460" rx="22" fill="url(#grid)"/>
+<ellipse cx="1115" cy="200" rx="340" ry="320" fill="url(#halo)"/>
+<path d="M32 74V32H74M1326 32H1368V74M1368 386V428H1326M74 428H32V386" fill="none" stroke="#6c8dac" stroke-width="2"/>
+<g fill="none" stroke="#58769d" stroke-opacity=".45" stroke-width="1.5">
+<path d="M800 84H892L929 121H1002M833 138H905L956 189M811 321H926L970 277M928 390H1001L1043 348M1200 99H1245L1280 64H1368M1219 303H1286L1321 338H1368M1255 214H1368"/>
+<path d="M818 96H868L904 132M1280 229H1335M1240 319H1271L1307 355"/>
 </g>
-<g transform="translate(865 175)">
-<circle r="116" fill="none" stroke="#32505f"/><circle r="86" fill="none" stroke="#32505f" stroke-dasharray="4 9"/>
-<path d="M-104 60L0 120L104 60V-60L0-120L-104-60Z" fill="#122c3a" stroke="#4ba9a2" stroke-width="1.5"/>
-<path d="M-104-60L0 0L104-60M0 0V120" fill="none" stroke="#4ba9a2" stroke-width="1.5"/>
-<path d="M-48-28L0-56L48-28L0 0Z" fill="#65e5be" fill-opacity=".25" stroke="#65e5be"/>
-<path d="M-48-28V28L0 56V0M48-28V28L0 56" fill="none" stroke="#65e5be" stroke-width="2"/>
-<circle cx="104" cy="-60" r="5" fill="#69b7ff"/><circle cx="-104" cy="60" r="5" fill="#65e5be"/>
-</g></svg>
+<g fill="#6caeff"><circle cx="800" cy="84" r="3"/><circle cx="833" cy="138" r="3"/><circle cx="811" cy="321" r="3"/><circle cx="928" cy="390" r="3"/><circle cx="1280" cy="64" r="3"/></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="72" y="77" fill="#75e9e0" font-size="14" letter-spacing="4">FAIZ ALAM / DIGITAL WORKSPACE</text>
+<text x="66" y="186" fill="#f2f5ff" font-size="91" font-weight="800" letter-spacing="-4">ryvex<tspan fill="url(#neon)">786</tspan></text>
+<text x="73" y="235" fill="#bdc9df" font-size="26">Turning business logic into working systems.</text>
+<text x="74" y="278" fill="#7f95b6" font-size="18">ERP development / data / process automation</text>
+<g font-size="14" font-family="Consolas,monospace">
+<rect x="73" y="319" width="249" height="38" rx="7" fill="#10262e" stroke="#23505a"/><text x="90" y="344" fill="#80e9de">Microsoft Dynamics 365 F&amp;O</text>
+<rect x="334" y="319" width="68" height="38" rx="7" fill="#142338" stroke="#2b4661"/><text x="354" y="344" fill="#94c7ff">X++</text>
+<rect x="414" y="319" width="68" height="38" rx="7" fill="#201e39" stroke="#464064"/><text x="434" y="344" fill="#c0aff5">SQL</text>
+</g>
+<text x="74" y="402" fill="#7185a5" font-size="13" letter-spacing="2">LEARN. BUILD. REFINE.</text>
+</g>
+<g transform="translate(1110 211)">
+<path d="M0-145L126-73V73L0 145L-126 73V-73Z" fill="#0e162b" stroke="#344968" stroke-width="2"/>
+<path d="M0-126L109-63V63L0 126L-109 63V-63Z" fill="none" stroke="url(#neon)" stroke-width="2"/>
+<path d="M-47 66V-65H19L52-32V0L27 25L66 66H27L-11 25H-17V66ZM-17-36V-3H8L22-17V-22L8-36Z" fill="url(#neon)" fill-rule="evenodd"/>
+<circle cx="0" cy="-145" r="5" fill="#b98cff"/><circle cx="-126" cy="73" r="5" fill="#31e8dc"/><circle cx="126" cy="73" r="5" fill="#5eaeff"/>
+</g>
+<text x="1000" y="395" font-family="Consolas,monospace" font-size="14" letter-spacing="3" fill="#7c8db0">&lt; SYSTEMS / LOGIC &gt;</text>
+</svg>

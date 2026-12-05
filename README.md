@@ -1,111 +1,111 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Faiz Alam — Ryvax. Business logic. Interactive worlds." />
+  <img src="./assets/banner.svg" width="100%" alt="ryvex786 — Faiz Alam. Enterprise systems, data, and process automation." />
 </p>
 
 <p align="center">
-  <a href="#selected-project">Selected project</a> &nbsp; / &nbsp;
-  <a href="#toolbox">Toolbox</a> &nbsp; / &nbsp;
-  <a href="#building-in-public">Activity</a> &nbsp; / &nbsp;
-  <a href="#lets-build">Collaborate</a>
+  <a href="https://www.linkedin.com/in/1alamfaiz/"><b>LinkedIn</b></a> &nbsp; / &nbsp;
+  <a href="https://x.com/Ryvex786"><b>X</b></a> &nbsp; / &nbsp;
+  <a href="https://www.reddit.com/user/Stalwart786/"><b>Reddit</b></a> &nbsp; / &nbsp;
+  <a href="https://t.me/Ryvex786"><b>Telegram</b></a> &nbsp; / &nbsp;
+  <a href="https://discord.com/channels/1572892708664643584/1572892710283649055"><b>Discord channel</b></a>
 </p>
 
-## Hey, I'm Faiz.
+<p align="center"><sub>Faiz Alam · Online as <b>ryvex786</b> · Discord: <b>Ryvex78</b></sub></p>
 
-I'm an **ERP developer** focused on **Microsoft Dynamics 365 Finance & Operations**, **X++**, **SQL**, and **business process automation**. I'm learning enterprise systems end to end—and exploring interactive development through Godot.
+## Business processes. Clear logic. Useful software.
 
-Here you'll find practical projects, experiments, and the work behind them.
+I'm **Faiz**, an **ERP developer** focused on **Microsoft Dynamics 365 Finance & Operations**, **X++**, **SQL**, and **business process automation**. I'm learning enterprise systems end to end and exploring technology through hands-on experiments.
+
+This is my space for practical projects, technical learning, and ideas taking shape.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 01 / Enterprise systems
-Understanding how business processes become working software: ERP logic, data, and automation.
 
-**Focus:** Dynamics 365 F&O · X++ · SQL
+Understanding how real business workflows translate into application logic.
+
+**Focus:** Dynamics 365 F&O · X++
 
 </td>
 <td width="50%" valign="top">
 
-### 02 / Interactive experiences
-Exploring gameplay, responsive controls, procedural effects, and clear interfaces.
+### 02 / Data & automation
 
-**Project stack:** Godot 4 · GDScript · 3D
+Exploring how data and repeatable processes can make everyday work simpler.
+
+**Focus:** SQL · Business process automation
 
 </td>
 </tr>
 </table>
 
-## Selected project
+## Technical focus
+
+| Area | What I'm working with |
+| :--- | :--- |
+| ERP development | Microsoft Dynamics 365 Finance & Operations |
+| Application logic | X++ |
+| Data | SQL |
+| Process improvement | Business process automation |
+| Learning | Enterprise systems end to end |
+
+<details>
+<summary><b>Open my learning notes</b></summary>
+
+<br>
+
+- Trace how business requirements become application behavior.
+- Understand the relationship between workflows, data, and business logic.
+- Explore automation through small, practical experiments.
+- Document what I learn so projects are easier to revisit and improve.
+
+</details>
+
+## Project lab
 
 ### Snake / Third Dimension
+**A hands-on learning experiment.**
 
-**A familiar game, rebuilt for a lit 3D arena.**
+I tried building a 3D snake game to explore something new. It sits here as an experiment alongside my main focus on ERP development and automation.
+
+<details>
+<summary><b>View the experiment, screenshot & technical details</b></summary>
+
+<br>
 
 <a href="https://github.com/faizalam70806/snake-3d">
-  <img src="https://raw.githubusercontent.com/faizalam70806/snake-3d/main/capture/snake-3d.png" width="100%" alt="Snake / Third Dimension — gameplay preview of the 3D arena" />
+<img src="https://raw.githubusercontent.com/faizalam70806/snake-3d/main/capture/snake-3d.png" width="100%" alt="Gameplay preview of the Snake 3D learning experiment" />
 </a>
 
-Classic snake mechanics with timed golden fruit, increasing difficulty, procedural sound, mouse and touch controls, and a locally saved personal best.
+Built with **Godot 4.4+** and **GDScript**. Includes a lit 3D arena, timed golden fruit, procedural sound, a saved personal best, and 23 deterministic gameplay checks.
 
-**Godot 4.4+** &nbsp; · &nbsp; **GDScript** &nbsp; · &nbsp; **23 deterministic gameplay checks**
-
-[**Explore the source →**](https://github.com/faizalam70806/snake-3d) &nbsp;&nbsp;
-[Setup & controls](https://github.com/faizalam70806/snake-3d#play) &nbsp;&nbsp;
-[Report a bug or suggest an idea](https://github.com/faizalam70806/snake-3d/issues)
-
-<details>
-<summary><b>Under the hood — explore the implementation</b></summary>
-
-<br>
-
-| Area | What's inside |
-| :--- | :--- |
-| Gameplay | Movement, scoring, collisions, fruit spawning, and persistent high scores |
-| Presentation | 3D arena, lighting, snake and food rendering, effects, and interface |
-| Audio | Procedurally generated sound effects |
-| Verification | Deterministic gameplay checks and command-line self-tests |
-
-The editable Godot project lives in [`app/`](https://github.com/faizalam70806/snake-3d/tree/main/app). Import `app/project.godot` into Godot 4.4 or later and press **F5**.
+[**Browse the source →**](https://github.com/faizalam70806/snake-3d) &nbsp; · &nbsp;
+[Setup & controls](https://github.com/faizalam70806/snake-3d#play)
 
 </details>
 
-## Toolbox
+## Work in progress
 
-| Area | Technologies & interests |
+[**Explore my repositories →**](https://github.com/faizalam70806?tab=repositories) &nbsp; · &nbsp;
+[Pull requests](https://github.com/search?q=author%3Afaizalam70806+is%3Apr&type=pullrequests) &nbsp; · &nbsp;
+[Issues](https://github.com/search?q=author%3Afaizalam70806+is%3Aissue&type=issues)
+
+My GitHub activity below reflects the work as it happens.
+
+## Find me online
+
+| Platform | Profile |
 | :--- | :--- |
-| Enterprise development | Microsoft Dynamics 365 Finance & Operations · X++ |
-| Data & processes | SQL · Business process automation |
-| Game development | Godot 4 · GDScript · 3D gameplay |
-| Current learning | Enterprise systems end to end · Interactive application development |
+| LinkedIn | [Faiz Alam · 1alamfaiz](https://www.linkedin.com/in/1alamfaiz/) |
+| X | [@Ryvex786](https://x.com/Ryvex786) |
+| Reddit | [u/Stalwart786](https://www.reddit.com/user/Stalwart786/) |
+| Telegram | [@Ryvex786](https://t.me/Ryvex786) |
+| Discord | **Ryvex78** · [Open channel](https://discord.com/channels/1572892708664643584/1572892710283649055) |
 
-## Building in public
-
-Follow the actual work as it evolves—project changes, pull requests, and conversations.
-
-[**Recent commits →**](https://github.com/faizalam70806/snake-3d/commits/main/) &nbsp;&nbsp;
-[Pull requests](https://github.com/search?q=author%3Afaizalam70806+is%3Apr&type=pullrequests) &nbsp;&nbsp;
-[Issues](https://github.com/search?q=author%3Afaizalam70806+is%3Aissue&type=issues) &nbsp;&nbsp;
-[Public repositories](https://github.com/faizalam70806?tab=repositories)
-
-<details>
-<summary><b>Explore my current focus</b></summary>
-
-<br>
-
-- **Enterprise:** deepen my understanding of Dynamics 365 F&O and business workflows.
-- **Data:** connect SQL and application logic to practical problems.
-- **Games:** explore how mechanics, controls, sound, and visual feedback work together.
-- **Sharing:** make projects easier to understand, run, and improve.
-
-</details>
-
-## Let's build
-
-Interested in ERP development, business automation, or Godot? Explore a project, share a reproducible bug report, or suggest an improvement.
-
-[**Start with Snake 3D →**](https://github.com/faizalam70806/snake-3d/issues) &nbsp; · &nbsp; [Follow my work](https://github.com/faizalam70806)
+<sub>The Discord channel link requires access to its server.</sub>
 
 ---
 
-<p align="center"><sub><b>FAIZ ALAM / RYVAX</b><br>Learning through building. Sharing the process.</sub></p>
+<p align="center"><b>ryvex786</b><br><sub>Learn. Build. Refine.</sub></p>

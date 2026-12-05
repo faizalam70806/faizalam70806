@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+<title id="title">Faiz Alam — Ryvax</title><desc id="desc">ERP development, business automation, and interactive worlds.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#132a3a"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#65e5be"/><stop offset="1" stop-color="#69b7ff"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8db7ce" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="350" rx="20" fill="url(#bg)"/><rect width="1200" height="350" rx="20" fill="url(#grid)"/>
+<rect x="0" y="0" width="7" height="350" fill="url(#accent)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect x="56" y="40" width="148" height="30" rx="15" fill="#173d43"/><circle cx="74" cy="55" r="4" fill="#65e5be"/>
+<text x="88" y="60" font-size="12" font-weight="700" fill="#a3f4dd" letter-spacing="2">RYVAX / DEV</text>
+<text x="55" y="144" font-size="64" font-weight="700" fill="#f1f7fc" letter-spacing="-2">Faiz Alam<tspan fill="#65e5be">.</tspan></text>
+<text x="58" y="190" font-size="24" fill="#bed0de">Business logic. Interactive worlds.</text>
+<text x="58" y="226" font-size="17" fill="#8fa8bc">ERP development · Automation · Game experiments</text>
+<path d="M58 258H664" stroke="#34505e"/>
+<text x="58" y="297" font-size="13" fill="#8fa8bc" letter-spacing="2">DYNAMICS 365 F&amp;O</text>
+<text x="283" y="297" font-size="13" fill="#8fa8bc" letter-spacing="2">X++ / SQL</text>
+<text x="448" y="297" font-size="13" fill="#8fa8bc" letter-spacing="2">GODOT / GDSCRIPT</text>
+</g>
+<g transform="translate(865 175)">
+<circle r="116" fill="none" stroke="#32505f"/><circle r="86" fill="none" stroke="#32505f" stroke-dasharray="4 9"/>
+<path d="M-104 60L0 120L104 60V-60L0-120L-104-60Z" fill="#122c3a" stroke="#4ba9a2" stroke-width="1.5"/>
+<path d="M-104-60L0 0L104-60M0 0V120" fill="none" stroke="#4ba9a2" stroke-width="1.5"/>
+<path d="M-48-28L0-56L48-28L0 0Z" fill="#65e5be" fill-opacity=".25" stroke="#65e5be"/>
+<path d="M-48-28V28L0 56V0M48-28V28L0 56" fill="none" stroke="#65e5be" stroke-width="2"/>
+<circle cx="104" cy="-60" r="5" fill="#69b7ff"/><circle cx="-104" cy="60" r="5" fill="#65e5be"/>
+</g></svg>

@@ -98,11 +98,11 @@ My GitHub activity below reflects the work as it happens.
 
 | Platform | Profile |
 | :--- | :--- |
-| LinkedIn | [Faiz Alam · 1alamfaiz](https://www.linkedin.com/in/1alamfaiz/) |
+| LinkedIn | [Faiz Alam](https://www.linkedin.com/in/1alamfaiz/) |
 | X | [@Ryvex786](https://x.com/Ryvex786) |
-| Reddit | [u/Stalwart786](https://www.reddit.com/user/Stalwart786/) |
+| Reddit | [Stalwart786](https://www.reddit.com/user/Stalwart786/) |
 | Telegram | [@Ryvex786](https://t.me/Ryvex786) |
-| Discord | **Ryvex78** · [Open channel](https://discord.com/channels/1572892708664643584/1572892710283649055) |
+| Discord |**Ryvex786**](https://discord.com/channels/1572892708664643584/1572892710283649055) |
 
 <sub>The Discord channel link requires access to its server.</sub>
 

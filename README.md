@@ -4,17 +4,27 @@
   <a href="https://www.linkedin.com/in/1alamfaiz/"><img src="https://img.shields.io/badge/LinkedIn-Faiz_Alam-0A66C2?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn: Faiz Alam"></a>
   <a href="https://x.com/Ryvex786"><img src="https://img.shields.io/badge/X-@Ryvex786-000000?style=flat-square&logo=x&logoColor=white" alt="X: @Ryvex786"></a>
   <a href="https://github.com/faizalam70806"><img src="https://img.shields.io/badge/Follow-@faizalam70806-24292f?style=flat-square&logo=github&logoColor=white" alt="Follow @faizalam70806 on GitHub"></a>
+  <a href="https://faizalam70806.github.io/saltcliff-open/"><img src="https://img.shields.io/badge/%E2%96%B6_Live_demo-Saltcliff_Open-2a9d5c?style=flat-square" alt="Live demo: Saltcliff Open"></a>
   <a href="https://faizalam70806.github.io/harukaze-station/"><img src="https://img.shields.io/badge/%E2%96%B6_Live_demo-Harukaze_Station-ff7aa8?style=flat-square" alt="Live demo: Harukaze Station"></a>
 </p>
 
 Hi, I'm **Faiz** 👋 I'm a final-year student at ABESEC working toward ERP development on **Microsoft Dynamics 365 Finance & Operations**. I like following a business process all the way down: the requirement, the data model, the X++ logic and the report at the end. On the side I build small 3D things for the web.
 
-- 🌸 **Just shipped:** [Harukaze Station](https://github.com/faizalam70806/harukaze-station), a 3D railway diorama that runs in your browser
+- 🎾 **Just shipped:** [Saltcliff Open](https://github.com/faizalam70806/saltcliff-open), a full tennis final simulated live in a 3D pixel-art diorama
+- 🌸 **Also live:** [Harukaze Station](https://github.com/faizalam70806/harukaze-station), a 3D railway diorama that runs in your browser
 - 🧠 **Building:** [a D365 F&O knowledge base](https://github.com/faizalam70806/d365-fo-brain) that Claude Code writes and Obsidian maps
 - 📊 **Latest analytics work:** [sales performance](https://github.com/faizalam70806/sales-performance-dashboard) across Excel, Power BI, Python and SQL
 - 🤝 **Open to:** ERP / D365 F&O internships and junior roles
 
-## 🌸 Featured: Harukaze Station
+## 🎾 Featured: Saltcliff Open
+
+<a href="https://faizalam70806.github.io/saltcliff-open/"><img src="https://raw.githubusercontent.com/faizalam70806/saltcliff-open/main/assets/hero.png" width="100%" alt="A packed grass-court tennis stadium on a cliff top in pixel art, with a clubhouse, a terrace of fans under parasols and a red and white lighthouse"></a>
+
+A whole tennis final on a chalk cliff, from the ferry docking to the trophy. Two invented pros play a real match with simulated ball physics, electronic line calling, challenges, rain delays and four surfaces, and a headless simulator checks that the statistics look like professional tennis. It ships as one HTML file with no image, font or sound files.
+
+**[▶ Open the live demo](https://faizalam70806.github.io/saltcliff-open/)** &nbsp;·&nbsp; [Source code](https://github.com/faizalam70806/saltcliff-open) &nbsp;·&nbsp; ⭐ Star it if you watched a whole set
+
+## 🌸 Harukaze Station
 
 <a href="https://faizalam70806.github.io/harukaze-station/"><img src="https://raw.githubusercontent.com/faizalam70806/harukaze-station/main/assets/demo.webp" width="100%" alt="A two-car train glides out of a tunnel into a small Japanese railway station in cherry-blossom season while the low-poly diorama slowly turns"></a>
 

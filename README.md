@@ -10,43 +10,47 @@
 
 Hi, I'm **Faiz** 👋 I'm a final-year student at ABESEC working toward ERP development on **Microsoft Dynamics 365 Finance & Operations**. I like following a business process all the way down: the requirement, the data model, the X++ logic and the report at the end. On the side I build small 3D things for the web.
 
-- 🎾 **Just shipped:** [Saltcliff Open](https://github.com/faizalam70806/saltcliff-open), a full tennis final simulated live in a 3D pixel-art diorama
-- 🌸 **Also live:** [Harukaze Station](https://github.com/faizalam70806/harukaze-station), a 3D railway diorama that runs in your browser
 - 🧠 **Building:** [a D365 F&O knowledge base](https://github.com/faizalam70806/d365-fo-brain) that Claude Code writes and Obsidian maps
 - 📊 **Latest analytics work:** [sales performance](https://github.com/faizalam70806/sales-performance-dashboard) across Excel, Power BI, Python and SQL
+- 🎾 **Side project, just shipped:** [Saltcliff Open](https://github.com/faizalam70806/saltcliff-open), a tennis final simulated live in a 3D pixel-art diorama
 - 🤝 **Open to:** ERP / D365 F&O internships and junior roles
 
-## 🎾 Featured: Saltcliff Open
+## 🧭 Featured work: ERP and data
 
-<a href="https://faizalam70806.github.io/saltcliff-open/"><img src="https://raw.githubusercontent.com/faizalam70806/saltcliff-open/main/assets/hero.png" width="100%" alt="A packed grass-court tennis stadium on a cliff top in pixel art, with a clubhouse, a terrace of fans under parasols and a red and white lighthouse"></a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/faizalam70806/d365-fo-brain"><img src="assets/cards/d365-fo-brain.png" width="100%" alt="Graph of the knowledge base: data entities, chain of command, procure to pay and other D365 concepts linked together"></a>
+      <br><b><a href="https://github.com/faizalam70806/d365-fo-brain">d365-fo-brain</a></b>
+      <br>A self-building D365 F&amp;O knowledge base. Claude Code turns Microsoft Learn sources into a linked wiki, with read-only sources enforced by permissions.
+      <br><sub>Dynamics 365 F&amp;O · X++ · Claude Code · Obsidian</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/faizalam70806/sales-performance-dashboard"><img src="assets/cards/sales-performance-dashboard.jpg" width="100%" alt="Excel sales dashboard with revenue and target KPIs and charts by region, category, month and sales rep"></a>
+      <br><b><a href="https://github.com/faizalam70806/sales-performance-dashboard">sales-performance-dashboard</a></b>
+      <br>500 sales records to a full report: 6-table Power BI model, 19 DAX measures, Excel dashboard, Python EDA and 15 acceptance tests.
+      <br><sub>Power BI · Excel · Python · SQLite</sub>
+    </td>
+  </tr>
+</table>
 
-A whole tennis final on a chalk cliff, from the ferry docking to the trophy. Two invented pros play a real match with simulated ball physics, electronic line calling, challenges, rain delays and four surfaces, and a headless simulator checks that the statistics look like professional tennis. It ships as one HTML file with no image, font or sound files.
+## 🎮 Side projects: 3D for the web
 
-**[▶ Open the live demo](https://faizalam70806.github.io/saltcliff-open/)** &nbsp;·&nbsp; [Source code](https://github.com/faizalam70806/saltcliff-open) &nbsp;·&nbsp; ⭐ Star it if you watched a whole set
-
-## 🌸 Harukaze Station
-
-<a href="https://faizalam70806.github.io/harukaze-station/"><img src="https://raw.githubusercontent.com/faizalam70806/harukaze-station/main/assets/demo.webp" width="100%" alt="A two-car train glides out of a tunnel into a small Japanese railway station in cherry-blossom season while the low-poly diorama slowly turns"></a>
-
-A rural Japanese railway station in spring, built as an interactive low-poly 3D diorama. The train keeps a timetable, the crossing bells ring, petals drift, and night mode lights up the village. One HTML file, no build step, every texture painted in code with Three.js.
-
-**[▶ Open the live demo](https://faizalam70806.github.io/harukaze-station/)** &nbsp;·&nbsp; [Source code](https://github.com/faizalam70806/harukaze-station) &nbsp;·&nbsp; ⭐ Star it if it made you smile
-
-## More projects
+Things I build for fun, each playable in the browser.
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/faizalam70806/d365-fo-brain"><img src="assets/cards/d365-fo-brain.png" alt="Graph of the knowledge base: data entities, chain of command, procure to pay and other D365 concepts linked together"></a>
-      <br><b><a href="https://github.com/faizalam70806/d365-fo-brain">d365-fo-brain</a></b>
-      <br>A self-building D365 F&amp;O knowledge base. Claude Code turns Microsoft Learn sources into a linked wiki, with read-only sources enforced by permissions.
-      <br><sub>Claude Code · Obsidian · X++</sub>
+      <a href="https://faizalam70806.github.io/saltcliff-open/"><img src="https://raw.githubusercontent.com/faizalam70806/saltcliff-open/main/assets/hero.png" alt="A packed grass-court tennis stadium on a cliff top in pixel art, with a clubhouse, a terrace of fans under parasols and a red and white lighthouse"></a>
+      <br><b><a href="https://github.com/faizalam70806/saltcliff-open">saltcliff-open</a></b> · <a href="https://faizalam70806.github.io/saltcliff-open/">▶ Live demo</a>
+      <br>A whole tennis final in a 3D pixel-art diorama, with simulated ball physics, line calling, weather and four surfaces. One HTML file.
+      <br><sub>Three.js · JavaScript · WebAudio</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/faizalam70806/sales-performance-dashboard"><img src="assets/cards/sales-performance-dashboard.jpg" alt="Excel sales dashboard with revenue and target KPIs and charts by region, category, month and sales rep"></a>
-      <br><b><a href="https://github.com/faizalam70806/sales-performance-dashboard">sales-performance-dashboard</a></b>
-      <br>500 sales records to a full report: 6-table Power BI model, 19 DAX measures, Excel dashboard, Python EDA and 15 acceptance tests.
-      <br><sub>Power BI · Excel · Python · SQLite</sub>
+      <a href="https://faizalam70806.github.io/harukaze-station/"><img src="assets/cards/harukaze-station.jpg" alt="A two-car train glides out of a tunnel into a small Japanese railway station in cherry-blossom season while the low-poly diorama slowly turns"></a>
+      <br><b><a href="https://github.com/faizalam70806/harukaze-station">harukaze-station</a></b> · <a href="https://faizalam70806.github.io/harukaze-station/">▶ Live demo</a>
+      <br>A rural Japanese railway station in spring as a low-poly diorama. The train keeps a timetable and night mode lights up the village.
+      <br><sub>Three.js · JavaScript</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://faizalam70806.github.io/snake-3d/"><img src="assets/cards/snake-3d.jpg" alt="3D snake game board with a green snake and an orange fruit in a lit teal arena"></a>

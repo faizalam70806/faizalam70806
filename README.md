@@ -8,7 +8,7 @@
   <a href="https://faizalam70806.github.io/harukaze-station/"><img src="https://img.shields.io/badge/%E2%96%B6_Live_demo-Harukaze_Station-ff7aa8?style=flat-square" alt="Live demo: Harukaze Station"></a>
 </p>
 
-Hi, I'm **Faiz** 👋 I'm a final-year student at ABESEC working toward ERP development on **Microsoft Dynamics 365 Finance & Operations**. I like following a business process all the way down: the requirement, the data model, the X++ logic and the report at the end. On the side I build small 3D things for the web.
+Hi, I'm **Faiz** 👋 I'm a final-year student at ABESEC working toward ERP development on **Microsoft Dynamics 365 Finance & Operation**. I like following a business process all the way down: the requirement, the data model, the X++ logic and the report at the end. On the side I build small 3D things for the web.
 
 - 🧠 **Building:** [a D365 F&O knowledge base](https://github.com/faizalam70806/d365-fo-brain) that Claude Code writes and Obsidian maps
 - 📊 **Latest analytics work:** [sales performance](https://github.com/faizalam70806/sales-performance-dashboard) across Excel, Power BI, Python and SQL

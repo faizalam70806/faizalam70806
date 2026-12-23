@@ -1,4 +1,7 @@
-<a href="https://github.com/faizalam70806"><img src="assets/header.png" width="100%" alt="Faiz Alam. Dynamics 365 Finance and Operations, X++ and SQL. A purchase runs from requisition to payment, and its receipt is 8 days late."></a>
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/live/banner-narrow.svg">
+  <img src="assets/live/banner.svg" width="100%" alt="Faiz Alam. Dynamics 365 Finance and Operations, X++ and SQL. At night, a full moon rises behind moving clouds, and a pirate ship sails on the horizon. A purchase runs from requisition to payment, and its receipt is 8 days late.">
+</picture>
 
 <picture>
   <source media="(max-width: 640px)" srcset="assets/live/hero-narrow.svg">

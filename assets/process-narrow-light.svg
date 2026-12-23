@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1072" viewBox="0 0 640 1072" role="img">
+<title>One breakdown, four projects: sensor alarm, work order, stock check, late delivery</title>
+<rect x="1.5" y="1.5" width="637" height="1069" rx="22" fill="#F9FBFF" stroke="#98B9F2" stroke-width="3"/>
+<text x="38" y="74" font-family="Inter" font-style="normal" font-weight="800" font-size="46" fill="#101A3F" text-anchor="start">One breakdown,</text>
+<text x="38" y="126" font-family="Inter" font-style="normal" font-weight="800" font-size="46" fill="#101A3F" text-anchor="start">four projects</text>
+<path d="M62 230L62 368" stroke="#0B53CE" stroke-width="6" fill="none"/>
+<path d="M49 365.8L75 365.8L62 384Z" fill="#0B53CE"/>
+<text x="106" y="358" font-family="Inter" font-style="normal" font-weight="600" font-size="24" fill="#101A3F" text-anchor="start">hands over data in code</text>
+<path d="M62 442L62 570" stroke="#5F8FE0" stroke-width="6" fill="none" stroke-dasharray="3 15" stroke-linecap="round"/>
+<path d="M49 577.8L75 577.8L62 596Z" fill="#5F8FE0"/>
+<text x="106" y="570" font-family="Inter" font-style="normal" font-weight="600" font-size="24" fill="#43507A" text-anchor="start">same process, not connected yet</text>
+<path d="M62 654L62 782" stroke="#5F8FE0" stroke-width="6" fill="none" stroke-dasharray="3 15" stroke-linecap="round"/>
+<path d="M49 789.8L75 789.8L62 808Z" fill="#5F8FE0"/>
+<text x="106" y="782" font-family="Inter" font-style="normal" font-weight="600" font-size="24" fill="#43507A" text-anchor="start">same process, not connected yet</text>
+<circle cx="62" cy="196" r="20" fill="#E9BA36"/>
+<text x="106" y="208" font-family="Inter" font-style="normal" font-weight="700" font-size="34" fill="#101A3F" text-anchor="start">Sensor alarm</text>
+<text x="106" y="246" font-family="Inter" font-style="normal" font-weight="600" font-size="25" fill="#0B53CE" text-anchor="start">predictive-maintenance-agent</text>
+<text x="106" y="284" font-family="Inter" font-style="normal" font-weight="500" font-size="24" fill="#101A3F" text-anchor="start">Possible air leak: 6.0 of 6 hours under load</text>
+<circle cx="62" cy="408" r="16" fill="#0B53CE" stroke="#0B53CE" stroke-width="7"/>
+<text x="106" y="420" font-family="Inter" font-style="normal" font-weight="700" font-size="34" fill="#101A3F" text-anchor="start">Work order</text>
+<text x="106" y="458" font-family="Inter" font-style="normal" font-weight="600" font-size="25" fill="#0B53CE" text-anchor="start">maintenance-triage-agent</text>
+<text x="106" y="496" font-family="Inter" font-style="normal" font-weight="500" font-size="24" fill="#101A3F" text-anchor="start">Proposal: CP-301, leak, level 2</text>
+<circle cx="62" cy="620" r="16" fill="#F9FBFF" stroke="#0B53CE" stroke-width="7"/>
+<text x="106" y="632" font-family="Inter" font-style="normal" font-weight="700" font-size="34" fill="#101A3F" text-anchor="start">Stock check</text>
+<text x="106" y="670" font-family="Inter" font-style="normal" font-weight="600" font-size="25" fill="#0B53CE" text-anchor="start">inventory-shortage-agent</text>
+<text x="106" y="708" font-family="Inter" font-style="normal" font-weight="500" font-size="24" fill="#101A3F" text-anchor="start">SEAL-45 runs short on 2 January 2027</text>
+<circle cx="62" cy="832" r="16" fill="#F9FBFF" stroke="#0B53CE" stroke-width="7"/>
+<text x="106" y="844" font-family="Inter" font-style="normal" font-weight="700" font-size="34" fill="#101A3F" text-anchor="start">Late delivery</text>
+<text x="106" y="882" font-family="Inter" font-style="normal" font-weight="600" font-size="25" fill="#0B53CE" text-anchor="start">D365FO-Vendor-Delivery-Management</text>
+<text x="106" y="920" font-family="Inter" font-style="normal" font-weight="500" font-size="24" fill="#101A3F" text-anchor="start">PO-51001 line 2: 8 days late, High risk</text>
+<text x="38" y="998" font-family="Inter" font-style="normal" font-weight="500" font-size="24" fill="#43507A" text-anchor="start">The sensor data is real. Assets, stock</text>
+<text x="38" y="1030" font-family="Inter" font-style="normal" font-weight="500" font-size="24" fill="#43507A" text-anchor="start">and orders are synthetic.</text>
+</svg>

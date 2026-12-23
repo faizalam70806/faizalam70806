@@ -25,8 +25,8 @@ Hi, I'm **Faiz** 👋 I'm a final-year student at ABESEC working toward **Micros
     <td width="50%" valign="top">
       <a href="https://github.com/faizalam70806/d365-fo-brain"><img src="assets/cards/d365-fo-brain.png" width="100%" alt="Ten linked topics, including procure to pay, data entities, chain of command and security roles"></a>
       <br><b><a href="https://github.com/faizalam70806/d365-fo-brain">d365-fo-brain</a></b>
-      <br>A D365 F&amp;O knowledge base. Claude Code turns Microsoft Learn sources into a linked wiki, with the sources set to read-only.
-      <br><sub>Dynamics 365 F&amp;O · X++ · Claude Code · Obsidian</sub>
+      <br>A D365 F&amp;O knowledge base. Microsoft Learn sources turned into a linked wiki, with the sources set to read-only.
+      <br><sub>Dynamics 365 F&amp;O · X++ · Obsidian</sub>
     </td>
   </tr>
   <tr>
@@ -83,7 +83,6 @@ Each row opens the source in the [vendor delivery extension](https://github.com/
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
 **Tools** &nbsp;
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="t d">
   <title id="t">Faiz Alam</title>
-  <desc id="d">ERP developer: Dynamics 365 Finance and Operations, X++ and SQL. Data tooling, process automation and 3D for the web.</desc>
+  <desc id="d">ERP developer: Dynamics 365 Finance and Operations, X++ and SQL. Data tooling, process automation and Python services.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1220"/>
@@ -92,6 +92,6 @@
     <text class="name" x="68" y="160">Faiz Alam</text>
     <rect x="72" y="182" width="120" height="4" rx="2" fill="url(#rule)"/>
     <text class="role" x="72" y="228">ERP Developer · Dynamics 365 F&amp;O · X++ · SQL</text>
-    <text class="tags" x="72" y="264">Data tooling  ·  Process automation  ·  3D for the web</text>
+    <text class="tags" x="72" y="264">Data tooling  ·  Process automation  ·  Python services</text>
   </g>
 </svg>

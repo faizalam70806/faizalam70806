@@ -9,7 +9,7 @@
 Hi, I'm **Faiz** 👋 I'm a final-year student at ABESEC working toward **Microsoft Dynamics 365 Finance & Operations** development. I like following a business process all the way down: the requirement, the data model, the X++ logic and the report at the end.
 
 - 🧾 **Building:** [a purchase follow-up extension in X++](https://github.com/faizalam70806/D365FO-Vendor-Delivery-Management), so a late delivery has an owner and a next step
-- 📚 **Learning in public:** [a linked D365 F&O knowledge base](https://github.com/faizalam70806/d365-fo-brain)
+- 📚 **Learning in public:** [a brain-shaped D365 F&O wiki](https://github.com/faizalam70806/d365-fo-brain) of 44 linked topics
 - 🤝 **Open to:** ERP and D365 F&O internships and junior roles
 
 ## 📁 Projects
@@ -23,10 +23,10 @@ Hi, I'm **Faiz** 👋 I'm a final-year student at ABESEC working toward **Micros
       <br><sub>Dynamics 365 F&amp;O · X++ · SSRS · Python</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/faizalam70806/d365-fo-brain"><img src="assets/cards/d365-fo-brain.png" width="100%" alt="Ten linked topics, including procure to pay, data entities, chain of command and security roles"></a>
+      <a href="https://github.com/faizalam70806/d365-fo-brain"><img src="assets/cards/d365-fo-brain.svg" width="100%" alt="A brain-shaped map of 44 linked topics in six groups, from X++ and data to purchasing, ledger and reports"></a>
       <br><b><a href="https://github.com/faizalam70806/d365-fo-brain">d365-fo-brain</a></b>
-      <br>A D365 F&amp;O knowledge base. Microsoft Learn sources turned into a linked wiki, with the sources set to read-only.
-      <br><sub>Dynamics 365 F&amp;O · X++ · Obsidian</sub>
+      <br>44 linked topics on X++, data, finance and supply chain, each traced to Microsoft Learn. Comes with labs, cheat sheets and 30 interview questions. The X++ examples are untested.
+      <br><sub>Dynamics 365 F&amp;O · X++ · Python · Obsidian</sub>
     </td>
   </tr>
   <tr>

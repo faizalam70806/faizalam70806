@@ -25,7 +25,7 @@ Hi, I'm **Faiz** 👋 I'm a final-year student at ABESEC working toward **Micros
     <td width="50%" valign="top">
       <a href="https://github.com/faizalam70806/d365-fo-brain"><img src="assets/cards/d365-fo-brain.svg" width="100%" alt="A brain-shaped map of 44 linked topics in six groups, from X++ and data to purchasing, ledger and reports"></a>
       <br><b><a href="https://github.com/faizalam70806/d365-fo-brain">d365-fo-brain</a></b>
-      <br>44 linked topics on X++, data, finance and supply chain, each traced to Microsoft Learn. Comes with labs, cheat sheets and 30 interview questions. The X++ examples are untested.
+      <br>44 linked topics on X++, data, finance and supply chain, each traced to Microsoft Learn. Comes with labs, cheat sheets and 38 interview questions. The X++ examples are untested.
       <br><sub>Dynamics 365 F&amp;O · X++ · Python · Obsidian</sub>
     </td>
   </tr>

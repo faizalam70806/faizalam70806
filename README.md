@@ -9,6 +9,7 @@
 </picture>
 
 <p align="center">
+  <a href="https://faizalam70806.github.io/"><img src="assets/live/button-portfolio.svg" height="38" alt="Portfolio"></a>
   <a href="https://faizalam70806.github.io/ryvex/"><img src="assets/live/button-live.svg" height="38" alt="Live demo: Ryvex"></a>
   <a href="https://www.linkedin.com/in/1alamfaiz/"><img src="assets/live/button-linkedin.svg" height="38" alt="LinkedIn"></a>
   <a href="https://x.com/Ryvex786"><img src="assets/live/button-x.svg" height="38" alt="X: @Ryvex786"></a>
